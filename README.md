@@ -1,54 +1,65 @@
 # Bookstore Sales Analysis
 
 ## Project Overview
-This project presents a comprehensive analysis of 300 bookstore sales transactions,
-focusing on **Genre**, **Author**, **Seasonality**, and **Customer Preferences** 
-to uncover actionable growth opportunities and support data-driven business decisions.
+This project was created as a **portfolio case study** 
+to demonstrate my approach to data-driven business analysis.
 
-The analysis combines exploratory data analysis, visual insights, and business-oriented recommendations, 
-and is supported by both a Jupyter Notebook and a presentation-style report.
+It analyzes 300 bookstore sales transactions to better understand how 
+**genres, authors, seasonality, and customer preferences** influence sales performance.
+The primary goal was not only to explore the data,
+but also to translate analytical findings into **practical, business-focused recommendations**.
+
+The dataset used in this project was **simulated and synthetically generated**
+to reflect realistic sales patterns and customer behavior, 
+and does not represent real customer data.
+
+The analysis is supported by exploratory data analysis
+in a Jupyter Notebook and a presentation-style
+report designed for non-technical stakeholders.
 
 ## Objectives
-- Identify high-performing and underperforming genres and authors  
-- Analyze seasonal and monthly sales trends  
-- Discover relationships between genres for cross-selling opportunities  
-- Translate data insights into clear business recommendations  
+- Understand which genres and authors drive the majority of sales  
+- Identify seasonal and monthly sales patterns  
+- Explore genre relationships that can support cross-selling strategies  
+- Convert analytical findings into clear, actionable business insights  
 
 ## Dataset
-- **Total Transactions:** 300  
-- **Key Features:** Genre, Author, Purchase Date, Customer Preferences  
-- **Data Type:** Transactional bookstore sales data  
+- **Total transactions:** 300  
+- **Key features:** Genre, Author, Purchase Date, Customer Preferences  
+- **Data type:** Simulated transactional bookstore sales data  
 
 
 ## Key Insights & Recommendations
 
-### 1. Genre and Author Performance
-High-performing genres and authors were identified as primary revenue drivers.  
+###  Genre and Author Performance
+Certain genres and authors consistently outperform others and act as primary revenue drivers.
+
 **Recommendation:**  
-Prioritize these genres and authors in inventory planning, shelf placement,
-and digital visibility across key sales channels.
+Focus inventory planning, shelf visibility, and digital promotion
+efforts on these high-performing genres and authors to maximize sales efficiency.
 
+###  Cross-Selling Opportunities
+Some lower-performing genres show improved performance when paired with popular genres.
 
-### 2. Cross-Selling Opportunities
-Weaker-performing genres show potential when paired with stronger genres.  
 **Recommendation:**  
-Implement targeted discount bundles and cross-selling campaigns to increase 
-average basket value and improve overall genre balance.
+Design targeted cross-selling campaigns and discount bundles 
+to increase average basket value while supporting weaker categories.
 
 
-### 3. Genre Relationship Analysis
-Detected genre-to-genre affinities reveal meaningful customer purchasing patterns.  
+###  Genre Relationship Analysis
+The analysis revealed meaningful genre-to-genre
+affinities that reflect customer purchasing behavior.
+
 **Recommendation:**  
-Leverage these relationships to optimize recommendation systems, 
-on-site product placement, and personalized email campaigns.
+Use these relationships to improve recommendation systems, 
+on-site product placement, and personalized email marketing.
 
+### Seasonal and Monthly Trends
+Sales volume fluctuates noticeably across different months.
 
-### 4. Seasonal and Monthly Trends
-Clear fluctuations in sales volume were observed across months.  
 **Recommendation:**  
-Increase promotional activity during low-sales periods and strategically
-reallocate marketing resources during peak months for improved efficiency.
-
+Increase promotional activity during low-demand periods
+and optimize marketing spend during peak months to improve overall efficiency.
 
 ## Tools & Technologies
 - Python  
@@ -57,12 +68,12 @@ reallocate marketing resources during peak months for improved efficiency.
 - Jupyter Notebook  
 - Visual Studio Code  
 
+
 ## Project Structure
 bookstore-analysis/
-├── data/ # Raw sales data (CSV)
+├── data/ # Simulated sales data (CSV)
 ├── notebook/ # Exploratory analysis and visualizations
 ├── pdf/ # Canva-designed project presentation
 
-
 ## Author
-Cansu Böğürcü
+cansu sude böğürcü
